@@ -218,3 +218,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#datafiles
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# MLflow local tracking
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Trained model artifacts
+*.pkl
+*.joblib
+
+# Monitoring output
+monitoring/reports/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
